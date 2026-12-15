@@ -1,2 +1,2 @@
-ads352 dersi Asya Yalçın 26041010014 proje ödevi
+ads352 dersi 
 ders için örnek site oluşturma deposudur.
